@@ -1,0 +1,55 @@
+{% extends 'celke/index.html' %} {% load static %} {% block conteudo %}
+<section class="about">
+  <div class="max-width">
+    <h2 class="title">Sobre Empresa</h2>
+    <div class="about-content">
+      <div class="column left">
+        <img src="{% static 'celke/img/evaldo.png' %}" alt="">
+      </div>
+      <div class="column right">
+        <div class="text">Desenvolvido para você atingir seus melhores índices de produtividade,
+        criatividade e bem-estar.</div>
+        <p>Guia rápido de Atalhos do LazyVim - Shift + h - navega pelas abas anterior;
+        Shift + L - ir para a próxima aba. A tecla leader é a de espaço. Leader+bd - fecha
+        o buffer ou aba atual. leader+bo - fecha todas as abas abertas.</p>
+      </div>
+    </div>
+    <div class="about-content">
+          <div class="column left">
+            <img src="{% static 'celke/img/evaldo.jpg' %}" alt="">
+          </div>
+          <div class="column right">
+            <div class="text">Desenvolvido para você atingir seus melhores índices de produtividade,
+            criatividade e bem-estar.</div>
+            <p>No final do século XIX, período marcado por grandes transformaçâo
+            sociais, politicas e culturais na Rússia, houve o Manifesto de
+            Emancipação, decretado pelo Czar Alexandre II, que em 1861 libertou
+            todos os servos submetidos à autoridade do nobres proprietários de terras, numa tentativa de modernizar o
+            país que acabou trazendo consequencias inesperadas.</p>
+          </div>
+    </div>
+    <div class="about-content">
+      <div class="column left">
+        <img src="{% static 'celke/img/evaldo.png' %}" alt="">
+      </div>
+      <div class="column right">
+        <div class="text">Aqui você tem os melhres comandos para ser um bom desenvolvedor
+          em programação usando o Vim, Nvim dentre outros.</div>
+        <p>Esc: sair do modo atual e ir para o modo de comando. J - mover o cursor para
+        baixo. k - mover o cursor para cima. H - mover cursor para a esquerda e L - mover
+        o cursor para a direita. Crtl i - entrar no modo de edição no caracter em que está
+        . gg - ir para o início do arquivo. w - pular uma palavra para frente.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<footer>
+  <span>Created By
+    <a href="https://celke.com.br">Celke</a>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"</s></script>
+    <script src="js/custom.js"></script>
+  </span>
+</footer>
+
+{% endblock %}

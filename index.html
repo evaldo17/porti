@@ -1,0 +1,98 @@
+{% load static %}
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="" />
+    <title>{% block titulo %} Site Evaldo {% endblock %}</title>
+    <script src="https://fontawesome.com" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="{% static 'celke/css/custom.css' %}" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="max-width">
+        <div class="logo"><a href="{% url 'home' %}">Evaldo</a></div>
+        <ul class="menu">
+          <li><a class="menu-btn" href="{% url 'home' %}">Home</a></li>
+          <li>
+            <a class="menu-btn" href="{% url 'sobre' %}">Sobre Empresa</a>
+          </li>
+          <li><a class="btn" href="{% url 'contato' %}">Contato</a></li>
+        </ul>
+        <div class="menu-btn">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+    </nav>
+    {% block conteudo %}
+    <main class="container">
+      <section class="top">
+        <div class="max-width">
+          <div class="top-content">
+            <div class="text-1">Temos a solucção</div>
+            <div class="text-2">que a sua empresa precisa</div>
+            <div class="text-3">Podemos ajudar a sua empresa</div>
+            <a href="{% url 'contato' %}">Entrar em Contato</a>
+          </div>
+        </div>
+      </section>
+      <section class="services">
+        <div class="max-width">
+          <h2 class="title">Serviços</h2>
+          <div class="serv-content">
+            <div class="card">
+              <div class="box">
+                <i class="fa-solid fa-wifi"></i>
+                <div class="text">Wifi Veloz</div>
+                <p>Estamos estudanto python com django, html e css, é um desafio para todos nós, no estudanto
+                a aprendizagem é satisfatória pois é algo nova a cada momento.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="box">
+                <i class="fa-solid fa-rocket"></i>
+                <div class="text">Espaço Inspirado</div>
+                <p>Estamos estudanto python com django, html e css, é um desafio para todos nós, no estudanto
+                a aprendizagem é satisfatória pois é algo nova a cada momento.</p>
+              </div>
+            </div>
+            <div class="card">
+              <div class="box">
+                <i class="fa-solid fa-handshake"></i>
+                <div class="text">Reuniões</div>
+                <p>Estamos estudanto python com django, html e css, é um desafio para todos nós, no estudanto
+                a aprendizagem é satisfatória pois é algo nova a cada momento.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="premium">
+        <div class="max-width">
+          <h2 class="title">Serviço Premium</h2>
+          <div class="premium-content">
+            <div class="column left">
+              <img src="{% static 'celke/img/evaldo.png' %}" width="" height="" alt="A bosta da imagem nao carrega">
+            </div>
+            <div class="column right">
+                <div class="text">Desenvolvido para você atingir seus melhores indices de produtividade, criatividade e bem-estar</div>
+                <p>Esta narrativa marcante acompanha não apenas a morte de um homem, mas o colapso silencioso de uma lógica inteira de existencia.
+                Entre salas bem decoradss, cargos reispeitáveis e frases educadas, instala-se uma dor que não encontra linguagem, a doença surge como uma fenda no cotidiano polido, 
+                rasgando o verniz social e expondo  o medo nu do fim.</p>
+                <a href="{% url 'contato' %}">Contato</a>
+            </div> 
+          </div>
+        </div>
+      </section>
+      <footer>
+        <span>Created By
+          <a href="https://celke.com.br">Celke</a></span>
+      </footer>
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+      <script src="{% static 'celke/js/custom.js' %}"></script>
+    </main>
+    {% endblock %}
+  </body>
+</html>
